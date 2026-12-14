@@ -1,0 +1,18 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+*.pem
+*.key
+
+# OS and editor temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
